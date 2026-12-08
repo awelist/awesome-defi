@@ -99,6 +99,7 @@
 - **[OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/)** - A library of secure smart contracts used in DeFi.
 - **[Immunefi](https://immunefi.com/)** - A bug bounty platform for DeFi and crypto projects, incentivizing security researchers.
 - **[Quantstamp](https://quantstamp.com/)** - A smart contract auditing service for DeFi projects.
+- [Scavenger Security Labs](https://api.leanupjs.org/docs) — Pay-per-call x402 Base USDC API and Streamable HTTP MCP endpoint for automated EVM bytecode/EIP-3009 hook checks ($0.02) and Solana SPL token rug-pull checks ($0.05).
 
 ## Educational Resources
 
