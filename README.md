@@ -82,6 +82,7 @@
 - **[Argent Wallet](https://www.argent.xyz/)** - A mobile Ethereum wallet with integrated DeFi features.
 - **[Zerion](https://zerion.io/)** - A wallet and DeFi interface for managing assets across different protocols.
 - **[Gnosis Safe](https://gnosis-safe.io/)** - A multi-signature wallet designed for secure management of DeFi assets.
+- **[IMBA Wallet](https://imbawallet.com/)** - Multi-chain crypto wallet (USDT TRC-20/TON, TON, BTC) on Web & Telegram Mini App with instant virtual Visa/Mastercard cards (Apple/Google Pay), travel eSIMs, and AI agent MCP/REST API.
 
 ## Analytics and Data Tools
 
