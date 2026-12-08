@@ -99,6 +99,7 @@
 - **[OpenZeppelin Contracts](https://docs.openzeppelin.com/contracts/)** - A library of secure smart contracts used in DeFi.
 - **[Immunefi](https://immunefi.com/)** - A bug bounty platform for DeFi and crypto projects, incentivizing security researchers.
 - **[Quantstamp](https://quantstamp.com/)** - A smart contract auditing service for DeFi projects.
+- **[Foreshock](https://foreshock.tech/categories)** - Dated, sourced risk ratings for 200+ DeFi protocols across nine categories (audits, admin control, governance, dependencies, incident history), ranked by category. Paid only by readers.
 
 ## Educational Resources
 
