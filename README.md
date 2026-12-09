@@ -47,6 +47,7 @@
 
 - **[Uniswap](https://uniswap.org/)** - A leading DEX on Ethereum for swapping ERC-20 tokens.
 - **[SushiSwap](https://sushi.com/)** - A community-driven DEX with additional features like staking and yield farming.
+- **[Melega DEX](https://www.melega.finance/)** - Web interface for token swaps on BNB Smart Chain with a compatible wallet.
 - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain, known for its low fees.
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
