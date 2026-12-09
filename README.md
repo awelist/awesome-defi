@@ -42,6 +42,7 @@
 - **[Curve Finance](https://curve.fi/)** - A decentralized exchange optimized for stablecoin trading with low slippage.
 - **[Yearn Finance](https://yearn.finance/)** - A DeFi yield aggregator that automates yield farming strategies for users.
 - **[Compound Finance](https://compound.finance/)** - A decentralized lending and borrowing protocol on Ethereum.
+- **[Limitless](https://limitless.buzz/)** - Permissionless token launchpad on Solana and Robinhood Chain with Token-2022 bonding curves and automatic graduation to Meteora DAMM v2.
 
 ## Decentralized Exchanges (DEXs)
 
