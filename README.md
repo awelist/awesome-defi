@@ -92,6 +92,7 @@
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for DeFi market data, derivatives positioning, DEX flow, on-chain risk, and narrative rotation.
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- **[StrictScore](https://strictscore.com/)** - Fundamental scoring engine (0-100) for DeFi and crypto assets with published sector weights, verifiable pillar calculations, and primary-source citations.
 
 ## Security and Auditing
 
