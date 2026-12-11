@@ -82,6 +82,7 @@
 - **[Argent Wallet](https://www.argent.xyz/)** - A mobile Ethereum wallet with integrated DeFi features.
 - **[Zerion](https://zerion.io/)** - A wallet and DeFi interface for managing assets across different protocols.
 - **[Gnosis Safe](https://gnosis-safe.io/)** - A multi-signature wallet designed for secure management of DeFi assets.
+- **[Gem Wallet](https://gemwallet.com/)** - An open-source, self-custodial mobile wallet with built-in swaps, staking and perpetuals across many blockchains.
 
 ## Analytics and Data Tools
 
