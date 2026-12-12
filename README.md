@@ -92,6 +92,7 @@
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for DeFi market data, derivatives positioning, DEX flow, on-chain risk, and narrative rotation.
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- **[AutoCat](https://autocatsol.com/scan/)** - A free Solana token screen with live scan pages for price, pool depth, a RugCheck risk summary, whale flow and sniper share, plus browser calculators for swap slippage, priority fees and account rent. No account or wallet connection is required.
 
 ## Security and Auditing
 
