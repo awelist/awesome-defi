@@ -94,6 +94,8 @@
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for DeFi market data, derivatives positioning, DEX flow, on-chain risk, and narrative rotation.
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
+- [optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size) — Open-source calculator for the optimal input size of two-pool constant-product (V2) arbitrage: closed form, net-of-gas quote, slice plan, no dependencies.
+- [pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner) — Read-only V2 pool depth scanner: amount out, exact max input for a price-impact budget, and depth within a band, no network or dependencies.
 
 ## Security and Auditing
 
