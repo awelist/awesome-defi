@@ -87,6 +87,7 @@
 
 ## Analytics and Data Tools
 
+- **[CipherHouse x402 Payer Classifier](https://x402.ratingplay.cc/)** - Open-source Base USDC x402 analytics dashboard and seller lookup that classifies paying wallets into human-like, agent-like, script-like, and operator self-test patterns from public on-chain logs.
 - **[DeFi Pulse](https://defipulse.com/)** - Tracks the total value locked (TVL) in DeFi protocols.
 - **[Zapper](https://zapper.fi/)** - A DeFi dashboard for tracking assets and yield farming positions.
 - **[Dune Analytics](https://dune.com/)** - A platform for querying and visualizing DeFi data.
