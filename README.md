@@ -93,6 +93,7 @@
 - **[DeBank](https://debank.com/)** - An analytics tool providing insights into DeFi portfolios and protocols.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for DeFi market data, derivatives positioning, DEX flow, on-chain risk, and narrative rotation.
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
+- **[Hyperliquid 2026 Tax-Loss Harvesting & DeFi Local Tools](https://bgdnkor.github.io/local-tools/tax-2026.html)** - Client-side, zero-signup Hyperliquid 2026 PnL & tax-loss harvesting scanner with IRS Form 8949 and Koinly CSV export.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
 
