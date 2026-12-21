@@ -87,6 +87,7 @@
 
 ## Analytics and Data Tools
 
+- **[BTCMox Aave Health Factor Calculator](https://www.btcmox.com/aave-health-factor-calculator/)** - Models how changes in collateral value, debt and the weighted liquidation threshold affect an Aave position’s health factor.
 - **[DeFi Pulse](https://defipulse.com/)** - Tracks the total value locked (TVL) in DeFi protocols.
 - **[Zapper](https://zapper.fi/)** - A DeFi dashboard for tracking assets and yield farming positions.
 - **[Dune Analytics](https://dune.com/)** - A platform for querying and visualizing DeFi data.
