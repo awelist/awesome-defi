@@ -95,6 +95,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[PolyPulse CLOB Scanner](https://github.com/devtino2605/polypulse-clob-scanner)** - Python CLI and browser scanner ranking Polymarket CLOB liquidity-reward pools by quadratic spread efficiency and competing orderbook depth.
 
 ## Security and Auditing
 
