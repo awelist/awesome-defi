@@ -103,6 +103,7 @@
 - **[Immunefi](https://immunefi.com/)** - A bug bounty platform for DeFi and crypto projects, incentivizing security researchers.
 - **[Quantstamp](https://quantstamp.com/)** - A smart contract auditing service for DeFi projects.
 - **[Foreshock](https://foreshock.tech/categories)** - Dated, sourced risk ratings for 200+ DeFi protocols across nine categories (audits, admin control, governance, dependencies, incident history), ranked by category. Paid only by readers.
+- **[TxGuard](https://txguard.aiutino-sfida.workers.dev/)** - Open-source pre-sign transaction firewall, EIP-712 signature checker, and token honeypot simulator across 10 EVM chains and Solana (free verdicts via REST/MCP, optional x402 signed reports).
 
 ## Educational Resources
 
