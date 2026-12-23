@@ -95,6 +95,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[Mooncatcher Wire](https://www.mooncatcherwire.com/)** - Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, Signals, and a keyless MCP server.
 
 ## Security and Auditing
 
