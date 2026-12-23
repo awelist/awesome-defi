@@ -95,6 +95,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[PerpLab](https://ilyakasterinbn-maker.github.io/)** - Free client-side perpetual futures calculators and live 3-venue funding-rate arbitrage scanner (Hyperliquid 1h normalized to 8h, Bybit v5, OKX v5) with CLMM impermanent loss simulation and Monte Carlo sizing.
 
 ## Security and Auditing
 
