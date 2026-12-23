@@ -96,6 +96,8 @@
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
 
+- **[YieldDesk](https://hazakzy.github.io/yielddesk/)** - A free browser-based calculator for modelling DeFi net yield, borrowing costs and downside scenarios using manually entered assumptions, with strategy comparison and export.
+
 ## Security and Auditing
 
 - **[CertiK](https://www.certik.com/)** - A leading blockchain security company offering audits for DeFi projects.
