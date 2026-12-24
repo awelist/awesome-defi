@@ -28,7 +28,6 @@
 
 ## General Resources
 
-- **[DeFi Pulse](https://defipulse.com/)** - A comprehensive dashboard tracking the total value locked (TVL) in DeFi protocols.
 - **[DeFi Llama](https://defillama.com/)** - An analytics platform tracking TVL across various DeFi platforms.
 - **[DeFi Safety](https://www.defisafety.com/)** - Provides safety ratings and assessments for DeFi projects.
 - **[Messari DeFi Overview](https://messari.io/defi)** - An overview of the DeFi ecosystem, including key metrics and analysis.
@@ -66,7 +65,7 @@
 - **[Harvest Finance](https://harvest.finance/)** - A yield optimizer platform that automatically farms the highest yields.
 - **[Beefy Finance](https://beefy.finance/)** - A yield optimizer on Binance Smart Chain that compounds user earnings automatically.
 - **[Convex Finance](https://www.convexfinance.com/)** - Allows Curve liquidity providers to earn boosted rewards without locking CRV tokens.
-- **[Alpaca Finance](https://www.alpacafinance.org/)** - A leveraged yield farming platform on Binance Smart Chain.
+- **[Alpaca Finance](https://github.com/alpaca-finance/bsc-alpaca-contract)** - Source code for the leveraged yield farming contracts on BNB Chain and Fantom.
 
 ## Stablecoins
 
@@ -87,7 +86,6 @@
 
 ## Analytics and Data Tools
 
-- **[DeFi Pulse](https://defipulse.com/)** - Tracks the total value locked (TVL) in DeFi protocols.
 - **[Zapper](https://zapper.fi/)** - A DeFi dashboard for tracking assets and yield farming positions.
 - **[Dune Analytics](https://dune.com/)** - A platform for querying and visualizing DeFi data.
 - **[DeBank](https://debank.com/)** - An analytics tool providing insights into DeFi portfolios and protocols.
@@ -106,8 +104,6 @@
 
 ## Educational Resources
 
-- **[DeFi 101 by Binance Academy](https://academy.binance.com/en/tag/defi)** - An introduction to the basics of DeFi.
-- **[DeFi Guide by CoinGecko](https://www.coingecko.com/en/learn/defi-guide)** - A comprehensive guide to getting started with DeFi.
 - **[The Defiant](https://thedefiant.io/)** - A news and analysis platform focused on DeFi.
 - **[CryptoZombies DeFi Course](https://cryptozombies.io/)** - A gamified platform for learning about DeFi and smart contracts.
 
