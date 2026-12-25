@@ -51,6 +51,7 @@
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
 - **[Bitpont](https://www.bitpont.com/)** - A multichain swap interface for reviewing routes and fees before signing with a wallet.
+- **[SwapRoute](https://botshelfvampire.com/swaproute/)** - A non-custodial swap interface in your own wallet: fixed wrapped bidirectional swaps and native-to-stable swaps on 7 EVM networks, Across native USDC on 5 networks, and fixed bidirectional Solana, Sui and Aptos swaps. No account or KYC. Flat 0.25% fee. Review before signing.
 
 ## Lending and Borrowing
 
