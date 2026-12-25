@@ -51,6 +51,7 @@
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
 - **[Bitpont](https://www.bitpont.com/)** - A multichain swap interface for reviewing routes and fees before signing with a wallet.
+- **[BlazePhoenix](https://blazephoenix.xyz/)** - An on-chain DEX aggregator whose quotes come from the same contract logic that settles the swap, read on the user's own RPC.
 
 ## Lending and Borrowing
 
