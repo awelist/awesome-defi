@@ -95,6 +95,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[Radar](https://radarscreener.xyz/)** - Multi-chain DEX screener across 62 chains with oldest-first Solana launch forensics, deployer funding and launch history, same-ticker OG checks, and an open read-only MCP server.
 
 ## Security and Auditing
 
