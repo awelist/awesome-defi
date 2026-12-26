@@ -110,6 +110,7 @@
 - **[DeFi Guide by CoinGecko](https://www.coingecko.com/en/learn/defi-guide)** - A comprehensive guide to getting started with DeFi.
 - **[The Defiant](https://thedefiant.io/)** - A news and analysis platform focused on DeFi.
 - **[CryptoZombies DeFi Course](https://cryptozombies.io/)** - A gamified platform for learning about DeFi and smart contracts.
+- **[DeFi Tools Guide: free DeFi tools](https://defitoolsguide.com/blog/free-defi-tools/)** - A guide to free DeFi tools grouped by job, covering wallets, bridges, swaps, yield and portfolio tracking.
 
 ## Community and Forums
 
