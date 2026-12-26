@@ -51,6 +51,7 @@
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
 - **[Bitpont](https://www.bitpont.com/)** - A multichain swap interface for reviewing routes and fees before signing with a wallet.
+- **[SwapRail](https://swaprail.aiutino-sfida.workers.dev)** - A non-custodial DEX swap aggregator for people and AI agents across 10 EVM chains, returning best-route quotes and unsigned swap transactions (0.15% fee on executed swaps) through a web app, REST API, and MCP server, with an optional TxGuard pre-sign safety check.
 
 ## Lending and Borrowing
 
