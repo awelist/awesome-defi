@@ -84,6 +84,7 @@
 - **[Zerion](https://zerion.io/)** - A wallet and DeFi interface for managing assets across different protocols.
 - **[Gnosis Safe](https://gnosis-safe.io/)** - A multi-signature wallet designed for secure management of DeFi assets.
 - **[Gem Wallet](https://gemwallet.com/)** - An open-source, self-custodial mobile wallet with built-in swaps, staking and perpetuals across many blockchains.
+- **[ABD Wallet](https://www.abdwallet.com)** - An open-source, zero-signup browser burner wallet with pre-sign simulation, GoPlus risk checks, 0% send fees, and optional cross-chain Sweep and Burn via LI.FI.
 
 ## Analytics and Data Tools
 
