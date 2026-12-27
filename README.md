@@ -51,6 +51,7 @@
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
 - **[Bitpont](https://www.bitpont.com/)** - A multichain swap interface for reviewing routes and fees before signing with a wallet.
+- **[Defleek](https://defleek.com/)** - Self-custody web interface for cross-chain swaps, gas refuels, and transfers with public and private routes, connected wallets, or one-time manual deposits.
 
 ## Lending and Borrowing
 
