@@ -36,6 +36,7 @@
 
 ## DeFi Protocols
 
+- **[Vestrionis](https://vestrionis.io/)** - DeFi platform on BNB Smart Chain offering fixed-term liquidity vaults with soulbound receipts (ERC-721); dApp: https://vestrionis.io/vault/
 - **[Uniswap](https://uniswap.org/)** - A decentralized exchange (DEX) for swapping ERC-20 tokens using an automated market maker (AMM) model.
 - **[Aave](https://aave.com/)** - A decentralized lending protocol allowing users to lend and borrow crypto assets.
 - **[MakerDAO](https://makerdao.com/)** - A decentralized protocol for generating the stablecoin DAI, using Ethereum as collateral.
