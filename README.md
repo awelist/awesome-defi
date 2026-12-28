@@ -51,6 +51,7 @@
 - **[Balancer](https://balancer.fi/)** - A DEX and automated portfolio manager for ERC-20 tokens.
 - **[1inch](https://1inch.io/)** - A DEX aggregator that finds the best rates across multiple DEXs.
 - **[Bitpont](https://www.bitpont.com/)** - A multichain swap interface for reviewing routes and fees before signing with a wallet.
+- **[Cross-Chain Swap Widget](https://github.com/adityawirawan002/cross-chain-swap-widget)** - Zero-dependency Shadow DOM Web Component and CLI comparing 10 non-custodial DEX and bridge liquidity rails across 59 chains without API keys or custody.
 
 ## Lending and Borrowing
 
