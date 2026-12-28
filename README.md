@@ -96,6 +96,7 @@
 - **[Token Terminal](https://tokenterminal.com/)** - Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - **[DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp)** - Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- **[Ticklab](https://github.com/Mine-FNL/ticklab)** - Backtesting and risk-analytics workbench for Uniswap V3 concentrated-liquidity LP strategies, with VaR/CVaR, Sharpe, Sortino and Calmar metrics and a self-validation harness.
 
 ## Security and Auditing
 
