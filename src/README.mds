@@ -13,12 +13,12 @@ toc = auto
   }
 
   section "DeFi Protocols" {
-    | - [Uniswap](https://uniswap.org/) — A decentralized exchange (DEX) for swapping ERC-20 tokens using an automated market maker (AMM) model.
-    | - [Aave](https://aave.com/) — A decentralized lending protocol allowing users to lend and borrow crypto assets.
+    | - [Uniswap (see DEXs)](#decentralized-exchanges-dexs) — A decentralized exchange (DEX) for swapping ERC-20 tokens using an automated market maker (AMM) model.
+    | - [Aave (see Lending and Borrowing)](#lending-and-borrowing) — A decentralized lending protocol allowing users to lend and borrow crypto assets.
     | - [MakerDAO](https://makerdao.com/) — A decentralized protocol for generating the stablecoin DAI, using Ethereum as collateral.
     | - [Curve Finance](https://curve.fi/) — A decentralized exchange optimized for stablecoin trading with low slippage.
-    | - [Yearn Finance](https://yearn.finance/) — A DeFi yield aggregator that automates yield farming strategies for users.
-    | - [Compound Finance](https://compound.finance/) — A decentralized lending and borrowing protocol on Ethereum.
+    | - [Yearn Finance (see Yield Farming and Staking)](#yield-farming-and-staking) — A DeFi yield aggregator that automates yield farming strategies for users.
+    | - [Compound Finance (see Lending and Borrowing)](#lending-and-borrowing) — A decentralized lending and borrowing protocol on Ethereum.
   }
 
   section "Decentralized Exchanges (DEXs)" {
