@@ -92,6 +92,7 @@
 - [Token Terminal](https://tokenterminal.com/) — Provides fundamental analysis of DeFi projects and protocols.
 - [Pharos](https://pharos.watch/) — Open-source stablecoin analytics dashboard covering peg stress, DEX liquidity, safety scores, blacklist events, mint/burn flows, and stablecoin failures.
 - [DeFi Protocol Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/defi-protocol-research-mcp) — Open-source local MCP server that lets AI agents list DeFi protocols and read protocol metadata and TVL observations.
+- [SwapSplit](https://swapsplit.pages.dev) — Open-source, no-wallet DEX large-order slippage and TWAP split-execution optimizer comparing live 1x vs 3x vs 8x KyberSwap quotes, refill sensitivity, and volatility break-even risk. ([Source](https://github.com/snow-324/swapsplit))
 
 ## Security and Auditing
 
